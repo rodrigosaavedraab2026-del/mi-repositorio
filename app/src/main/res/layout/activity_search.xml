@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="@color/fondo_claro">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="¿Qué página deseas visitar?"
+        android:textSize="20sp"
+        android:textColor="@color/texto_oscuro"
+        android:layout_marginBottom="24dp"/>
+
+    <EditText
+        android:id="@+id/etUrl"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Ej: www.google.com"
+        android:background="@color/white"
+        android:padding="12dp"
+        android:layout_marginBottom="24dp"
+        android:textColor="@color/texto_oscuro"/>
+
+    <Button
+        android:id="@+id/btnBuscar"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="BUSCAR"
+        android:backgroundTint="@color/pastel_rosa"
+        android:textColor="@color/texto_oscuro"
+        android:textStyle="bold"/>
+</LinearLayout>
